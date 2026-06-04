@@ -10,4 +10,4 @@ wheels/
 .venv/
 __pycache__/
 *.pyc
-model/best.pt
+model/best.pt   
