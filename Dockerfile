@@ -13,12 +13,9 @@ RUN pip install uv
 COPY pyproject.toml .
 
 RUN uv pip install --system --no-cache \
-    fastapi \
-    pillow \
-    python-multipart \
-    uvicorn \
-    "ultralytics[export]" \
-    --extra-index-url https://download.pytorch.org/whl/cpu \
+    fastapi pillow python-multipart uvicorn ultralytics
+
+RUN uv pip install --system --no-cache \
     torch torchvision --index-url https://download.pytorch.org/whl/cpu
 
 COPY app/ ./app/
